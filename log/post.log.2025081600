@@ -1,0 +1,2 @@
+time="2025-08-16 00:00:00.008" level=INFO source=D:/go_project/go_frame/post/database/gorm/connection.go:71 msg="ping post db"
+time="2025-08-16 00:24:42.707" level=INFO source=D:/go_project/go_frame/Post/gin_main.go:32 msg="receive term signal interrupt, going to exit"

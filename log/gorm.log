@@ -1,0 +1,51 @@
+
+2025/08/13 13:12:11 D:/go_project/go_frame/orm/gorm/create.go:50 Error 1364 (HY000): Field 'create_time' doesn't have a default value
+[1.065ms] [rows:0] INSERT INTO `user` (`city`,`degree`,`gender`,`uid`) VALUES ('上海','本科','男',90999)
+
+2025/08/13 13:12:11 D:/go_project/go_frame/orm/gorm/create.go:55 Error 1364 (HY000): Field 'create_time' doesn't have a default value
+[0.528ms] [rows:0] INSERT INTO `user` (`city`,`degree`,`gender`,`uid`) VALUES ('北京','本科','男',70794),('深圳','本科','男',25693)
+
+2025/08/13 13:14:47 D:/go_project/go_frame/orm/gorm/create.go:50 Error 1364 (HY000): Field 'create_time' doesn't have a default value
+[1.229ms] [rows:0] INSERT INTO `user` (`city`,`degree`,`gender`,`uid`) VALUES ('上海','本科','男',39825)
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:85
+[info] exec hook BeforeSave
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:90
+[info] exec hook BeforeCreate
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:95
+[info] exec hook AfterCreate
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:100
+[info] exec hook AfterSave
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:16
+[28.068ms] [rows:1] INSERT INTO `user` (`uid`,`degree`,`keywords`,`create_time`,`update_time`,`gender`,`city`) VALUES (46792,'本科','["编程","golang"]','2025-08-13 13:16:01.854','2025-08-13 13:16:01.854','男','上海')
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:34
+[6.596ms] [rows:2] INSERT INTO `user` (`uid`,`degree`,`keywords`,`create_time`,`update_time`,`gender`,`city`) VALUES (19757,'本科','["编程","golang"]','2025-08-13 13:16:01.854','2025-08-13 13:16:01.854','男','上海'),(65804,'本科','["编程","golang"]','2025-08-13 13:16:01.854','2025-08-13 13:16:01.854','男','上海')
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:85
+[info] exec hook BeforeSave
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:90
+[info] exec hook BeforeCreate
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:95
+[info] exec hook AfterCreate
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:100
+[info] exec hook AfterSave
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:44
+[6.527ms] [rows:1] INSERT INTO `user` (`uid`,`degree`,`keywords`,`create_time`,`update_time`,`gender`,`city`) VALUES (48500,'本科','["编程","golang"]','2025-08-13 13:16:01.854','2025-08-13 13:16:01.854','男','上海')
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:85
+[info] exec hook BeforeSave
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:90
+[info] exec hook BeforeCreate
+
+2025/08/13 13:16:01 D:/go_project/go_frame/orm/gorm/create.go:44 Error 1062 (23000): Duplicate entry '48500' for key 'user.idx_uid'
+[3.474ms] [rows:0] INSERT INTO `user` (`uid`,`degree`,`keywords`,`create_time`,`update_time`,`gender`,`city`) VALUES (48500,'本科','["编程","golang"]','2025-08-13 13:16:01.854','2025-08-13 13:16:01.854','男','上海')

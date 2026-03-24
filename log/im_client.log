@@ -1,0 +1,109 @@
+2025/04/18 21:17:03 用户1在这些群里map[1:{}]
+2025/04/18 21:17:03 开始消费队列u1_computer
+2025/04/18 21:17:03 开始消费队列g1_u1_computer
+2025/04/18 21:17:03 准备写入文件data/im/client/user/u1/g1
+2025/04/18 21:17:03 from u1 to g1 windowSession 
+2025/04/18 21:17:09 用户2在这些群里map[1:{}]
+2025/04/18 21:17:09 开始消费队列u2_computer
+2025/04/18 21:17:09 开始消费队列g1_u2_computer
+2025/04/18 21:17:09 准备写入文件data/im/client/user/u2/g1
+2025/04/18 21:17:09 from u1 to g1 windowSession 
+2025/04/18 21:17:09 from u1 to g1 windowSession 
+2025/04/18 21:17:16 用户3在这些群里map[1:{}]
+2025/04/18 21:17:16 开始消费队列u3_computer
+2025/04/18 21:17:16 开始消费队列g1_u3_computer
+2025/04/18 21:17:16 准备写入文件data/im/client/user/u3/g1
+2025/04/18 21:17:16 from u1 to g1 windowSession 
+2025/04/18 21:17:16 from u1 to g1 windowSession 
+2025/04/18 21:17:37 关闭老channel，打开新channel
+2025/04/18 21:17:37 from u1 to g1 windowSession g1
+2025/04/18 21:17:37 from u1 to g1 windowSession 
+2025/04/18 21:17:37 from u1 to g1 windowSession 
+2025/04/18 21:17:37 消息id 1744982245625529 写入channel
+2025/04/18 21:17:57 关闭老channel，打开新channel
+2025/04/18 21:17:57 from u2 to g1 windowSession g1
+2025/04/18 21:17:57 from u2 to g1 windowSession 
+2025/04/18 21:17:57 from u2 to g1 windowSession g1
+2025/04/18 21:17:57 消息id 1744982266822536 写入channel
+2025/04/18 21:17:57 消息id 1744982266822536 写入channel
+2025/04/18 21:18:13 关闭老channel，打开新channel
+2025/04/18 21:18:13 from u3 to g1 windowSession g1
+2025/04/18 21:18:13 from u3 to g1 windowSession g1
+2025/04/18 21:18:13 from u3 to g1 windowSession g1
+2025/04/18 21:18:13 消息id 1744982281855897 写入channel
+2025/04/18 21:18:13 消息id 1744982281855897 写入channel
+2025/04/18 21:18:13 消息id 1744982281855897 写入channel
+2025/04/18 21:18:31 from u3 to g1 windowSession g1
+2025/04/18 21:18:31 from u3 to g1 windowSession g1
+2025/04/18 21:18:31 from u3 to g1 windowSession g1
+2025/04/18 21:18:31 消息id 1744982300955019 写入channel
+2025/04/18 21:18:31 消息id 1744982300955019 写入channel
+2025/04/18 21:18:31 消息id 1744982300955019 写入channel
+2025/04/19 07:30:49 用户1在这些群里map[1:{}]
+2025/04/19 07:30:49 开始消费队列u1_computer
+2025/04/19 07:30:49 开始消费队列g1_u1_computer
+2025/04/19 07:30:54 用户2在这些群里map[1:{}]
+2025/04/19 07:30:54 开始消费队列u2_computer
+2025/04/19 07:30:54 开始消费队列g1_u2_computer
+2025/04/19 07:30:59 用户3在这些群里map[1:{}]
+2025/04/19 07:30:59 开始消费队列u3_computer
+2025/04/19 07:30:59 开始消费队列g1_u3_computer
+2025/04/19 07:32:33 关闭老channel，打开新channel
+2025/04/19 07:32:33 send message failed: websocket: write closed
+2025/04/19 07:34:20 send message failed: write tcp 127.0.0.1:60864->127.0.0.1:5678: write: broken pipe
+2025/04/19 07:34:37 用户1在这些群里map[1:{}]
+2025/04/19 07:34:37 开始消费队列u1_computer
+2025/04/19 07:34:37 开始消费队列g1_u1_computer
+2025/04/19 07:34:50 关闭老channel，打开新channel
+2025/04/19 07:34:50 准备写入文件data/im/client/user/u1/u1
+2025/04/19 07:34:50 from u1 to u2 windowSession u2
+2025/04/19 07:34:50 消息id 1745019276874742 写入channel
+2025/04/19 07:34:57 用户2在这些群里map[1:{}]
+2025/04/19 07:34:57 开始消费队列u2_computer
+2025/04/19 07:34:57 开始消费队列g1_u2_computer
+2025/04/19 07:34:57 准备写入文件data/im/client/user/u2/u1
+2025/04/19 07:34:57 from u1 to u2 windowSession 
+2025/04/19 07:35:06 用户3在这些群里map[1:{}]
+2025/04/19 07:35:06 开始消费队列u3_computer
+2025/04/19 07:35:06 开始消费队列g1_u3_computer
+2025/04/19 07:36:12 关闭老channel，打开新channel
+2025/04/19 07:36:12 准备写入文件data/im/client/user/u1/u2
+2025/04/19 07:36:12 from u2 to u1 windowSession u2
+2025/04/19 07:36:12 消息id 1745019359939243 写入channel
+2025/04/19 07:36:12 准备写入文件data/im/client/user/u2/u2
+2025/04/19 07:36:12 from u2 to u1 windowSession u1
+2025/04/19 07:36:12 消息id 1745019359939243 写入channel
+2025/04/19 07:36:41 关闭老channel，打开新channel
+2025/04/19 07:36:41 准备写入文件data/im/client/user/u2/u3
+2025/04/19 07:36:41 from u3 to u2 windowSession u1
+2025/04/19 07:36:41 准备写入文件data/im/client/user/u3/u3
+2025/04/19 07:36:41 from u3 to u2 windowSession u2
+2025/04/19 07:36:41 消息id 1745019388704026 写入channel
+2025/04/19 07:37:32 关闭老channel，打开新channel
+2025/04/19 07:37:32 from u2 to u3 windowSession u3
+2025/04/19 07:37:32 消息id 1745019440847848 写入channel
+2025/04/19 07:37:32 准备写入文件data/im/client/user/u3/u2
+2025/04/19 07:37:32 from u2 to u3 windowSession u2
+2025/04/19 07:37:32 消息id 1745019440847848 写入channel
+2025/04/19 07:38:23 关闭老channel，打开新channel
+2025/04/19 07:38:23 准备写入文件data/im/client/user/u3/g1
+2025/04/19 07:38:23 准备写入文件data/im/client/user/u2/g1
+2025/04/19 07:38:23 准备写入文件data/im/client/user/u1/g1
+2025/04/19 07:38:23 from u1 to g1 windowSession u2
+2025/04/19 07:38:23 from u1 to g1 windowSession u3
+2025/04/19 07:38:23 from u1 to g1 windowSession g1
+2025/04/19 07:38:23 消息id 1745019490363884 写入channel
+2025/04/19 07:38:57 关闭老channel，打开新channel
+2025/04/19 07:38:57 from u2 to g1 windowSession g1
+2025/04/19 07:38:57 消息id 1745019524650601 写入channel
+2025/04/19 07:38:57 from u2 to g1 windowSession u2
+2025/04/19 07:38:57 from u2 to g1 windowSession g1
+2025/04/19 07:38:57 消息id 1745019524650601 写入channel
+2025/04/19 07:38:57 消息id 1745019524650601 写入channel
+2025/04/19 07:39:20 关闭老channel，打开新channel
+2025/04/19 07:39:20 from u3 to g1 windowSession g1
+2025/04/19 07:39:20 from u3 to g1 windowSession g1
+2025/04/19 07:39:20 from u3 to g1 windowSession g1
+2025/04/19 07:39:20 消息id 1745019548926910 写入channel
+2025/04/19 07:39:20 消息id 1745019548926910 写入channel
+2025/04/19 07:39:20 消息id 1745019548926910 写入channel

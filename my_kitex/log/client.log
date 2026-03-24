@@ -1,0 +1,64 @@
+2025/04/24 16:18:35.720470 middle_ware.go:39: [Info] Math Add use time 102 ms
+2025/04/24 16:18:35.720702 main.go:126: [Info] 0 8
+2025/04/24 16:18:35.822109 middle_ware.go:39: [Info] Math Sub use time 101 ms
+2025/04/24 16:18:35.822209 main.go:150: [Info] 2
+2025/04/24 16:20:16.164279 middle_ware.go:39: [Info] Math Add use time 101 ms
+2025/04/24 16:20:16.164279 main.go:126: [Info] 0 8
+2025/04/24 16:20:16.265166 middle_ware.go:39: [Info] Math Sub use time 100 ms
+2025/04/24 16:20:16.265668 main.go:150: [Info] 2
+2025/04/24 16:25:43.548359 middle_ware.go:39: [Info] Math Add use time 101 ms
+2025/04/24 16:25:43.548359 main.go:126: [Info] 0 8
+2025/04/24 16:25:43.649083 middle_ware.go:39: [Info] Math Sub use time 100 ms
+2025/04/24 16:25:43.649083 main.go:150: [Info] 2
+2025/04/24 16:26:41.630420 middle_ware.go:39: [Info] Math Add use time 101 ms
+2025/04/24 16:26:41.630925 main.go:126: [Info] 0 8
+2025/04/24 16:26:41.731651 middle_ware.go:39: [Info] Math Sub use time 100 ms
+2025/04/24 16:26:41.731651 main.go:150: [Info] 2
+2025/04/24 16:28:24.865996 middle_ware.go:39: [Info] Math Add use time 102 ms
+2025/04/24 16:28:24.865996 main.go:126: [Info] 0 8
+2025/04/24 16:28:24.966512 middle_ware.go:39: [Info] Math Sub use time 100 ms
+2025/04/24 16:28:24.966512 main.go:150: [Info] 2
+2025/04/24 16:30:54.896400 middle_ware.go:39: [Info] Math Add use time 101 ms
+2025/04/24 16:30:54.896905 main.go:126: [Info] 0 8
+2025/04/24 16:30:54.897407 middle_ware.go:39: [Info] Math Sub use time 0 ms
+2025/04/24 16:30:54.897407 main.go:148: [Error] service discovery error: no instance remains for dqq.math
+2025/04/24 16:44:25.482316 middle_ware.go:39: [Info] Math Add use time 102 ms
+2025/04/24 16:44:25.482819 main.go:128: [Info] 0 8
+2025/04/24 16:44:25.583427 middle_ware.go:39: [Info] Math Sub use time 100 ms
+2025/04/24 16:44:25.583933 main.go:152: [Info] 2
+2025/04/24 16:48:17.995691 middle_ware.go:39: [Info] Math Add use time 102 ms
+2025/04/24 16:48:17.995691 main.go:128: [Info] 0 8
+2025/04/24 16:48:18.096535 middle_ware.go:39: [Info] Math Sub use time 100 ms
+2025/04/24 16:48:18.096535 main.go:152: [Info] 2
+2025/04/24 16:49:19.964792 middle_ware.go:39: [Info] Math Add use time 101 ms
+2025/04/24 16:49:19.964792 main.go:128: [Info] 0 8
+2025/04/24 16:49:20.066640 middle_ware.go:39: [Info] Math Sub use time 101 ms
+2025/04/24 16:49:20.066746 main.go:152: [Info] 2
+2025/04/24 16:50:25.973306 middle_ware.go:39: [Info] Math Add use time 101 ms
+2025/04/24 16:50:25.973306 main.go:128: [Info] 0 8
+2025/04/24 16:50:26.074690 middle_ware.go:39: [Info] Math Sub use time 101 ms
+2025/04/24 16:50:26.074690 main.go:152: [Info] 2
+2025/04/24 16:51:20.650107 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:51:20.751404 middle_ware.go:39: [Info] Math Add use time 102 ms
+2025/04/24 16:51:20.751404 main.go:130: [Info] 0 8
+2025/04/24 16:51:20.752705 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:51:20.853083 middle_ware.go:39: [Info] Math Sub use time 101 ms
+2025/04/24 16:51:20.853083 main.go:154: [Info] 2
+2025/04/24 16:52:58.962611 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:52:59.063535 middle_ware.go:39: [Info] Math Add use time 101 ms
+2025/04/24 16:52:59.064039 main.go:129: [Info] 0 8
+2025/04/24 16:52:59.064743 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:52:59.165285 middle_ware.go:39: [Info] Math Sub use time 101 ms
+2025/04/24 16:52:59.165285 main.go:153: [Info] 2
+2025/04/24 16:55:55.530516 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:55:55.631564 middle_ware.go:39: [Info] Math Add use time 102 ms
+2025/04/24 16:55:55.631564 main.go:130: [Info] 0 8
+2025/04/24 16:55:55.632636 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:55:55.732894 middle_ware.go:39: [Info] Math Sub use time 101 ms
+2025/04/24 16:55:55.733397 main.go:154: [Info] 2
+2025/04/24 16:59:04.558020 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:59:04.659686 middle_ware.go:39: [Info] service Math method Add use time 102 ms
+2025/04/24 16:59:04.659686 main.go:130: [Info] 0 8
+2025/04/24 16:59:04.660783 conn_pool.go:183: [Debug] KITEX: New grpc client connection succeed, network=tcp, address=127.0.0.1:5678
+2025/04/24 16:59:04.761273 middle_ware.go:39: [Info] service Math method Sub use time 101 ms
+2025/04/24 16:59:04.761851 main.go:154: [Info] 2

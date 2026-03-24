@@ -1,0 +1,13 @@
+2025/04/18 21:18:34 read error:websocket: close 1006 (abnormal closure): unexpected EOF
+2025/04/18 21:18:34 close websocket connection
+2025/04/18 21:18:34 write ping error:write tcp 127.0.0.1:5678->127.0.0.1:60828: use of closed network connection
+2025/04/18 21:18:37 read error:websocket: close 1006 (abnormal closure): unexpected EOF
+2025/04/18 21:18:37 close websocket connection
+2025/04/18 21:18:40 write ping error:write tcp 127.0.0.1:5678->127.0.0.1:60942: use of closed network connection
+2025/04/18 21:18:41 read error:websocket: close 1006 (abnormal closure): unexpected EOF
+2025/04/18 21:18:41 close websocket connection
+2025/04/18 21:18:43 write ping error:write tcp 127.0.0.1:5678->127.0.0.1:60730: use of closed network connection
+2025/04/19 07:32:20 http: response.WriteHeader on hijacked connection from main.Speak (main.go:140)
+2025/04/19 07:32:20 http: response.Write on hijacked connection from main.Speak (main.go:141)
+2025/04/19 07:32:20 close websocket connection
+2025/04/19 07:32:23 write ping error:write tcp 127.0.0.1:5678->127.0.0.1:60864: use of closed network connection

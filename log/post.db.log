@@ -1,0 +1,615 @@
+
+2025/05/02 22:57:00 D:/go_project/go_frame/post/database/gorm/user.go:62
+[36.614ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 22:58:09 D:/go_project/go_frame/post/database/gorm/user.go:62
+[14.231ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 23:01:03 D:/go_project/go_frame/post/database/gorm/user.go:62
+[12.691ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 23:06:12 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.162ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 23:10:40 D:/go_project/go_frame/post/database/gorm/user.go:62
+[13.033ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 23:11:26 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.762ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 23:11:58 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.428ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 23:17:43 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.353ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/02 23:35:07 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.857ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 13:55:23 D:/go_project/go_frame/post/database/gorm/user.go:62
+[19.762ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 14:02:34 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.827ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 14:52:17 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.970ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 14:55:47 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.047ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 14:56:12 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 15:54:00 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.380ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 15:55:10 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 15:56:53 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.504ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 16:01:27 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.232ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 16:04:03 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.851ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 19:06:06 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.754ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:00:48 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.662ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:01:46 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.693ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:03:10 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.956ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:04:18 D:/go_project/go_frame/post/database/gorm/user.go:62
+[27.111ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:06:34 D:/go_project/go_frame/post/database/gorm/user.go:62
+[29.776ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:09:03 D:/go_project/go_frame/post/database/gorm/user.go:62
+[51.033ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:09:57 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.854ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:11:13 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.864ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:55:16 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.774ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 22:56:59 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.661ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/05/03 23:29:32 D:/go_project/go_frame/post/database/gorm/user.go:62
+[37.991ms] [rows:1] SELECT * FROM `user` WHERE name='dqq' ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:04:19 D:/go_project/go_frame/post/database/gorm/news.go:86
+[49.469ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:04:19 D:/go_project/go_frame/post/database/gorm/news.go:94
+[4.735ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:04:19 D:/go_project/go_frame/post/database/gorm/user.go:50
+[80.923ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:04:19 D:/go_project/go_frame/post/database/gorm/user.go:50
+[3.817ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:04:19 D:/go_project/go_frame/post/database/gorm/user.go:50
+[1.507ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:04:37 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.821ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:04:37 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.000ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:04:37 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.505ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:04:37 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.566ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:04:37 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:04:37 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:07:05 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.844ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:07:05 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.507ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:07:05 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.000ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:07:05 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:07:05 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.710ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:07:05 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:08:41 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.999ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:08:41 D:/go_project/go_frame/post/database/gorm/news.go:94
+[2.815ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:08:41 D:/go_project/go_frame/post/database/gorm/user.go:50
+[1.605ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:08:41 D:/go_project/go_frame/post/database/gorm/user.go:50
+[1.795ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:08:41 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.565ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:09:10 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.504ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:09:10 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.498ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:09:10 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.505ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:09:10 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:09:10 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.532ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:09:10 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:14:36 D:/go_project/go_frame/post/database/gorm/user.go:62
+[3.702ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:14:37 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.214ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:14:37 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.616ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:14:37 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.669ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:14:37 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:14:37 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:15:50 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.009ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:15:50 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.540ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:15:50 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.800ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:15:50 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:15:50 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:01 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.507ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:01 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.505ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:16:01 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.000ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:16:01 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:01 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:01 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:02 D:/go_project/go_frame/post/database/gorm/user.go:50
+[1.605ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:56 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.505ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:16:56 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.698ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:16:56 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:56 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:56 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.572ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:16:56 D:/go_project/go_frame/post/database/gorm/user.go:50
+[1.245ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:17:22 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.507ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:17:22 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.753ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:17:22 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.000ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:17:22 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:17:22 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:17:22 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.539ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:17:23 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.509ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:18:55 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.508ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:18:55 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.677ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:18:55 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:18:55 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.540ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:18:55 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:19:00 D:/go_project/go_frame/post/database/gorm/user.go:50
+[11.235ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:21:56 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.877ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:21:56 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.504ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:21:56 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.521ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:21:56 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:21:56 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:21:59 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.565ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:22:28 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.129ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:22:28 D:/go_project/go_frame/post/database/gorm/news.go:94
+[2.275ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:22:28 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.920ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:22:28 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.505ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:22:28 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:22:31 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.680ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:24:25 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.151ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:24:25 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.943ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:24:25 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.506ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:24:25 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:24:25 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:24:33 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.530ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:26:40 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.527ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:26:40 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.621ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:26:40 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.769ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:26:40 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:26:40 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.742ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:26:44 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.589ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:28:51 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.584ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:28:51 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.548ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:28:51 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.710ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:28:51 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:28:51 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:28:59 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.909ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:32:34 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.618ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:32:34 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.525ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:32:34 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.696ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:32:34 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:32:34 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.765ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:32:40 D:/go_project/go_frame/post/database/gorm/user.go:50
+[2.148ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:36:08 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.235ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 16:36:08 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.603ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 16:36:08 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.520ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:36:08 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:36:08 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 16:36:12 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.528ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:02:12 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.242ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 17:02:12 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.511ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 17:02:12 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.556ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:02:12 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.769ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:02:12 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:02:12 D:/go_project/go_frame/post/database/gorm/user.go:50
+[1.602ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:02:29 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:09 D:/go_project/go_frame/post/database/gorm/news.go:23
+[13.577ms] [rows:1] INSERT INTO `news` (`user_id`,`title`,`article`,`create_time`,`delete_time`) VALUES (5,'观沧海','树木丛生，百草丰茂。','2025-07-16 17:03:09.642',NULL)
+
+2025/07/16 17:03:09 D:/go_project/go_frame/post/database/gorm/news.go:63
+[6.582ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 18 ORDER BY `news`.`id` LIMIT 1
+
+2025/07/16 17:03:09 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:10 D:/go_project/go_frame/post/database/gorm/user.go:50
+[4.002ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:10 D:/go_project/go_frame/post/database/gorm/news.go:63
+[52.725ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 18 ORDER BY `news`.`id` LIMIT 1
+
+2025/07/16 17:03:18 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.543ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 17:03:18 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.000ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 17:03:18 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.533ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:18 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.534ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:18 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:19 D:/go_project/go_frame/post/database/gorm/user.go:50
+[2.058ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:30 D:/go_project/go_frame/post/database/gorm/news.go:63
+[0.947ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 18 ORDER BY `news`.`id` LIMIT 1
+
+2025/07/16 17:03:30 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:31 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.507ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 17:03:31 D:/go_project/go_frame/post/database/gorm/news.go:63
+[0.795ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 18 ORDER BY `news`.`id` LIMIT 1
+
+2025/07/16 18:23:25 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.044ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 18:23:25 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.518ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 18:23:25 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.589ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:23:25 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:23:25 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 15 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:23:25 D:/go_project/go_frame/post/database/gorm/user.go:50
+[3.003ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:23:29 D:/go_project/go_frame/post/database/gorm/user.go:50
+[9.994ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:23:41 D:/go_project/go_frame/post/database/gorm/news.go:23
+[27.804ms] [rows:1] INSERT INTO `news` (`user_id`,`title`,`article`,`create_time`,`delete_time`) VALUES (5,'7646','7365376876','2025-07-16 18:23:41.284',NULL)
+
+2025/07/16 18:23:41 D:/go_project/go_frame/post/database/gorm/news.go:63
+[0.503ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 19 ORDER BY `news`.`id` LIMIT 1
+
+2025/07/16 18:23:41 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:23:41 D:/go_project/go_frame/post/database/gorm/news.go:63
+[0.510ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 19 ORDER BY `news`.`id` LIMIT 1
+
+2025/07/16 18:23:41 D:/go_project/go_frame/post/database/gorm/user.go:50
+[27.756ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:24:39 D:/go_project/go_frame/post/database/gorm/news.go:86
+[1.111ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/07/16 18:24:39 D:/go_project/go_frame/post/database/gorm/news.go:94
+[1.033ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/07/16 18:24:39 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.506ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:24:39 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.600ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:24:39 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:24:40 D:/go_project/go_frame/post/database/gorm/user.go:50
+[9.365ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/07/16 18:24:43 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.528ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:58:59 D:/go_project/go_frame/post/database/gorm/news.go:86
+[40.745ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/08/15 23:58:59 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.908ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/08/15 23:58:59 D:/go_project/go_frame/post/database/gorm/user.go:50
+[26.739ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:58:59 D:/go_project/go_frame/post/database/gorm/user.go:50
+[1.759ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:58:59 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.522ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:15 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.111ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:15 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.000ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/08/15 23:59:15 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.505ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/08/15 23:59:15 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:15 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.797ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:15 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:40 D:/go_project/go_frame/post/database/gorm/user.go:62
+[0.505ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:46 D:/go_project/go_frame/post/database/gorm/user.go:62
+[1.450ms] [rows:1] SELECT * FROM `user` WHERE name='张朝阳' ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:46 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.890ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/08/15 23:59:46 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.507ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/08/15 23:59:46 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:46 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:46 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:51 D:/go_project/go_frame/post/database/gorm/news.go:63
+[1.031ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 18 ORDER BY `news`.`id` LIMIT 1
+
+2025/08/15 23:59:51 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:51 D:/go_project/go_frame/post/database/gorm/news.go:63
+[0.506ms] [rows:1] SELECT * FROM `news` WHERE delete_time is null AND `news`.`id` = 18 ORDER BY `news`.`id` LIMIT 1
+
+2025/08/15 23:59:55 D:/go_project/go_frame/post/database/gorm/news.go:86
+[0.529ms] [rows:1] SELECT count(*) FROM `news` WHERE delete_time is null
+
+2025/08/15 23:59:55 D:/go_project/go_frame/post/database/gorm/news.go:94
+[0.550ms] [rows:3] SELECT * FROM `news` WHERE delete_time is null ORDER BY create_time desc LIMIT 3
+
+2025/08/15 23:59:55 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:55 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
+
+2025/08/15 23:59:55 D:/go_project/go_frame/post/database/gorm/user.go:50
+[0.000ms] [rows:1] SELECT * FROM `user` WHERE `user`.`id` = 5 ORDER BY `user`.`id` LIMIT 1
